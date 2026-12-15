@@ -1,0 +1,11 @@
+# VLESS простыми словами
+
+> VLESS — лёгкий протокол из семейства Xray: он не шифрует данные сам, а передаёт их внутри TLS или Reality. Поэтому трафик выглядит как обычное защищённое соединение с сайтом и реже распознаётся. Подключаются к VLESS через клиенты Happ, v2RayTun или Hiddify — например, с подпиской Mamba VPN.
+
+Обновлено: 11 декабря 2026.
+
+## Страницы
+- [VLESS Reality: как работает и зачем нужен](https://vless-gid.com/reality/)
+- [VLESS-ключи: где взять и чем опасны бесплатные](https://vless-gid.com/klyuchi/)
+- [Настройка VLESS: клиенты для всех устройств](https://vless-gid.com/nastroyka/)
+- [VLESS, WireGuard, Shadowsocks: что выбрать](https://vless-gid.com/sravnenie/)
